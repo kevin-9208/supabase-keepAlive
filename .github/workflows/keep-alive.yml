@@ -2,7 +2,7 @@ name: Supabase Keep Alive
 
 on:
   schedule:
-    - cron: '40 7 * * *'
+    - cron: '40 4 * * *'
   workflow_dispatch: # 允许手动触发，方便测试
 
 jobs:
